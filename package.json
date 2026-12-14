@@ -34,7 +34,7 @@
   "buildPath": "build",
   "libPath": "node_modules",
   "dependencies": {
-    "dompurify": "^3.5.0",
+    "dompurify": "^3.5.1",
     "jquery": "^4.1.0",
     "mustache": "^4.2.0",
     "timeago.js": "^4.3.1",
