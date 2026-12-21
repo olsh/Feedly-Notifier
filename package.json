@@ -4,10 +4,10 @@
   "devDependencies": {
     "@eslint/compat": "^2.1.1",
     "@eslint/js": "^10.0.1",
-    "@playwright/test": "^1.65.2",
+    "@playwright/test": "^1.66.0",
     "@vitest/coverage-v8": "^5.1.2",
-    "addons-linter": "^10.17.0",
-    "eslint": "^10.16.0",
+    "addons-linter": "^10.18.0",
+    "eslint": "^10.17.0",
     "eslint-plugin-jquery": "^1.5.1",
     "globals": "^17.15.0",
     "grunt": "^1.6.3",
@@ -16,11 +16,11 @@
     "grunt-preprocess": "^5.1.0",
     "grunt-string-replace": "^1.3.3",
     "grunt-zip": "^1.0.0",
-    "jsdom": "^31.0.1",
+    "jsdom": "^31.3.0",
     "preprocess": "^3.2.0",
-    "selenium-webdriver": "^4.54.0",
+    "selenium-webdriver": "^4.55.0",
     "vitest": "^5.0.0",
-    "web-ext": "^10.9.0"
+    "web-ext": "^10.10.0"
   },
   "repository": {
     "type": "git",
