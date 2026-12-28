@@ -4,7 +4,7 @@
   "devDependencies": {
     "@eslint/compat": "^2.1.1",
     "@eslint/js": "^10.0.1",
-    "@playwright/test": "^1.66.0",
+    "@playwright/test": "^1.66.1",
     "@vitest/coverage-v8": "^5.1.2",
     "addons-linter": "^10.18.0",
     "eslint": "^10.17.0",
